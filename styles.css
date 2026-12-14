@@ -1987,6 +1987,21 @@ body.llm-hub-hide-workspace-folder .nav-folder > .nav-folder-title[data-path="LL
   height: 44px;
 }
 
+.is-mobile .llm-hub-vault-tool-menu {
+  box-sizing: border-box;
+  left: var(--llm-hub-vault-menu-left, 0);
+  width: var(--llm-hub-vault-menu-width, 280px);
+  max-height: var(--llm-hub-vault-menu-height, 60dvh);
+  min-width: 0;
+  overflow-y: auto;
+  overflow-wrap: anywhere;
+  overscroll-behavior: contain;
+}
+
+.is-mobile .llm-hub-vault-tool-rate {
+  min-width: 0;
+}
+
 .is-mobile .llm-hub-vault-tool-item {
   padding: 12px 16px;
   font-size: 14px;
