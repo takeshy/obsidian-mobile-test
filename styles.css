@@ -1981,6 +1981,20 @@ body.llm-hub-hide-workspace-folder .nav-folder > .nav-folder-title[data-path="LL
   cursor: not-allowed;
 }
 
+.llm-hub-vault-tool-menu .llm-hub-vault-tool-routing {
+  border-bottom: 1px solid var(--background-modifier-border);
+  background: var(--background-secondary);
+}
+
+.is-mobile .llm-hub-vault-tool-routing {
+  min-height: 44px;
+  font-size: 14px;
+}
+
+.is-mobile .llm-hub-vault-tool-routing input {
+  flex-shrink: 0;
+}
+
 /* Mobile styles for vault tool */
 .is-mobile .llm-hub-vault-tool-btn {
   width: 44px;
