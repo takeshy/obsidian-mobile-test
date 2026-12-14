@@ -647,6 +647,48 @@ body.llm-hub-hide-workspace-folder .nav-folder > .nav-folder-title[data-path="LL
 }
 
 /* Mobile Styles */
+.is-mobile :is(.llm-hub-settings-render-root, .llm-hub-api-provider-modal) {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  touch-action: pan-y pinch-zoom;
+}
+
+/* Obsidian gives every phone input and button the full row width. */
+.is-mobile :is(.llm-hub-settings-render-root, .llm-hub-api-provider-modal) .setting-item-control {
+  flex-wrap: wrap;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.is-mobile :is(.llm-hub-settings-render-root, .llm-hub-api-provider-modal) .setting-item-control > :is(input, select, textarea, button) {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.is-mobile :is(.llm-hub-settings-render-root, .llm-hub-api-provider-modal) .setting-item-control button:not(.clickable-icon) {
+  white-space: normal;
+  height: auto;
+  min-height: var(--input-height);
+}
+
+/* The outer custom Setting also matches Obsidian's full-width control rule.
+   Keep simple toggles compact and give a provider's actions their own line. */
+.is-phone .modal .llm-hub-settings-render-root .setting-item.mod-toggle > .setting-item-control:has(> .checkbox-container:only-child) {
+  flex: none;
+  width: auto;
+}
+
+.is-phone .llm-hub-settings-render-root .setting-item.mod-toggle:has(.llm-hub-cli-row-status) {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.is-phone :is(.llm-hub-settings-render-root, .llm-hub-api-provider-modal) .setting-item-info {
+  max-width: 100%;
+  margin-inline-end: 0;
+}
+
 .is-mobile .llm-hub-icon-btn {
   padding: 10px;
   min-width: 44px;
