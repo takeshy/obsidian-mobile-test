@@ -1,11 +1,11 @@
 {
 	"id": "mobile-test",
 	"name": "Mobile Test",
-	"minAppVersion": "0.15.0",
-	"description": "AI assistant with chat, workflow automation, and semantic search (RAG). Powered by Gemini API or CLI tools.",
+	"minAppVersion": "1.13.0",
+	"description": "Mobile test build of LLM Hub with API chat, vault search and workflows.",
 	"author": "takeshy",
 	"authorUrl": "https://github.com/takeshy",
 	"fundingUrl": "https://buymeacoffee.com/takeshy",
 	"isDesktopOnly": false,
-	"version": "1.3.117"
+	"version": "1.3.118"
 }
